@@ -1,0 +1,3 @@
+# Pig Game project
+
+Pig Game is made with HTML, CSS and JS, it is a 2 person game with each player compiting to reach first at 100 points. The game is simple to play and it is played by throwing the dice as many times they want and gather points, but there is a catch if the dice is rolled with the number 1 on it you lose all the points that you gathered and then it's the next player turn. To be noted when you press the hold button you "save" the points that you earned on your round and by pressing it, it's the next player turn. Also by pressing the "New Game" button the game restarts and the scores go back to 0. Good luck and have fun playing it and remember first to reach 100 points wins!
